@@ -1,8 +1,9 @@
 ![Reborn logo](https://i.imgur.com/DUZk08U.png)
 
-# Reborn2Client
+# Very fucking unfinnished Reborn2Client
 
 Succesor to the Reborn Client.
+By John Nathan
 
 Windows desktop client for Counter-Strike: Reborn II (C++20, Win32, WebView2).
 
