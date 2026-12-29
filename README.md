@@ -2,6 +2,8 @@
 
 # Reborn2Client
 
+Succesor to the Reborn Client.
+
 Windows desktop client for Counter-Strike: Reborn II (C++20, Win32, WebView2).
 
 Handles web auth, `csreborn://` URI protocol (`inspect`, `connect`, `open`, `run`), SHA-256 game file verification, ECDSA P-256 signed updates, Workshop map sync, Steam Cloud config sync, friends/chat windows, and game launch.
